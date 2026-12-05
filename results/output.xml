@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.13 on win32)" generated="2026-12-05T12:59:10.945954" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Test" source="C:\Users\matha\Downloads\robotsparebin_robot_framework\robotsparebin_robot_framework\login_test.robot">
+<kw name="Open RobotSpareBin Login Page" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-12-05T12:59:11.253343" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\matha\\Downloads\\robotsparebin_robot_framework\\results\\browser\\traces\\temp\\c9ce1121-c29b-40fc-ba36-ead2547688ce"}</msg>
+<msg time="2026-12-05T12:59:15.828801" level="INFO">Starting Browser process C:\Users\matha\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:55586</msg>
+<msg time="2026-12-05T12:59:19.865168" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\matha\\Downloads\\robotsparebin_robot_framework\\results\\browser\\traces\\temp\\c9ce1121-c29b-40fc-ba36-ead2547688ce"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-12-05T12:59:11.252758" elapsed="8.612897"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-12-05T12:59:19.867859" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-12-05T12:59:19.882388" level="INFO">Successfully created context. </msg>
+<msg time="2026-12-05T12:59:19.882673" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-12-05T12:59:19.866079" elapsed="0.017010"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-12-05T12:59:21.221073" level="INFO">Successfully initialized new page object and opened url: https://robotsparebinindustries.com/</msg>
+<arg>${URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-12-05T12:59:19.883500" elapsed="1.338751"/>
+</kw>
+<kw name="Set Viewport Size" owner="Browser">
+<msg time="2026-12-05T12:59:21.319204" level="INFO">Set viewport size to: {"width":1920,"height":1080}</msg>
+<arg>1920</arg>
+<arg>1080</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Sets current Pages viewport size to specified dimensions.</doc>
+<status status="PASS" start="2026-12-05T12:59:21.222886" elapsed="0.097252"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-12-05T12:59:21.359850" level="INFO">Waited for Element with selector id=username at state visible</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>visible</arg>
+<arg>timeout=20s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-12-05T12:59:21.320331" elapsed="0.039951"/>
+</kw>
+<status status="PASS" start="2026-12-05T12:59:11.252182" elapsed="10.108370"/>
+</kw>
+<test id="s1-t1" name="Valid Login And Logout" line="20">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-12-05T12:59:21.398816" level="INFO">Waited for Element with selector id=username at state visible</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>visible</arg>
+<arg>timeout=20s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-12-05T12:59:21.384366" elapsed="0.014998"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-12-05T12:59:21.401272" level="INFO">Fills the text 'maria' in the given field.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${USERNAME}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-12-05T12:59:21.399964" elapsed="0.021802"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-12-05T12:59:21.423083" level="INFO">Fills the text 'thoushallnotpass' in the given field.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${PASSWORD}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-12-05T12:59:21.422242" elapsed="0.029024"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-12-05T12:59:21.454472" level="INFO">Clicks the element 'xpath=//button[normalize-space()='Log in']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-12-05T12:59:21.452446" elapsed="0.058285"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-12-05T12:59:22.353482" level="INFO">Waited for Element with selector text=Log out at state visible</msg>
+<arg>${LOGOUT_LINK}</arg>
+<arg>visible</arg>
+<arg>timeout=20s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-12-05T12:59:21.511478" elapsed="0.842327"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-12-05T12:59:22.386138" level="INFO">Text: 'maria\nLog out\n🤖⚙️ RobotSpareBin Industries Inc.\nThe leader in refurbished and dubious quality spare parts for robots, since 1982!\nHome\nOrder your robot!\nFirst name\nLast name\nSales target ($)\n$5,000\n$10,000\n$15,000\n$20,000\n$25,000\n$30,000\n$35,000\n$40,000\n$45,000\n$50,000\n$55,000\n$60,000\n$65,000\n$70,000\n$75,000\n$80,000\n$85,000\n$90,000\n$95,000\n$100,000\nSales result ($)\nSUBMIT\nCopyright © 2020 Robocorp Technologies, Inc.'</msg>
+<msg time="2026-12-05T12:59:22.387496" level="INFO">${landing_text} = maria
+Log out
+🤖⚙️ RobotSpareBin Industries Inc.
+The leader in refurbished and dubious quality spare parts for robots, since 1982!
+Home
+Order your robot!
+First name
+Last name
+Sales target ($)
+$5,000
+$1...</msg>
+<var>${landing_text}</var>
+<arg>body</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-12-05T12:59:22.354342" elapsed="0.033385"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${landing_text}</arg>
+<arg>Sales</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-12-05T12:59:22.388339" elapsed="0.001197"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-12-05T12:59:22.397670" level="INFO">Waited for Element with selector text=Log out at state visible</msg>
+<arg>${LOGOUT_LINK}</arg>
+<arg>visible</arg>
+<arg>timeout=20s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-12-05T12:59:22.389911" elapsed="0.008206"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-12-05T12:59:22.401890" level="INFO">Clicks the element 'text=Log out'.</msg>
+<arg>${LOGOUT_LINK}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-12-05T12:59:22.399070" elapsed="0.037648"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-12-05T12:59:24.299958" level="INFO">Waited for Element with selector id=username at state visible</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>visible</arg>
+<arg>timeout=20s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-12-05T12:59:22.437628" elapsed="1.862591"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-12-05T12:59:24.306382" level="INFO">Waited for Element with selector id=password at state visible</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>visible</arg>
+<arg>timeout=20s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-12-05T12:59:24.300804" elapsed="0.005962"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-05T12:59:24.308367" level="INFO">Login and logout successfully verified.</msg>
+<arg>Login and logout successfully verified.</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-05T12:59:24.307319" elapsed="0.001289"/>
+</kw>
+<doc>Verify successful login and logout using valid credentials.</doc>
+<status status="PASS" start="2026-12-05T12:59:21.360763" elapsed="2.948366"/>
+</test>
+<kw name="Close Browser" owner="Browser" type="TEARDOWN">
+<msg time="2026-12-05T12:59:24.718829" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-05T12:59:24.326383" elapsed="0.392780"/>
+</kw>
+<status status="PASS" start="2026-12-05T12:59:10.964272" elapsed="13.755036"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login Test" id="s1" pass="1" fail="0" skip="0">Login Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
