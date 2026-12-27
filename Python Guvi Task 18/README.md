@@ -7,7 +7,7 @@ This folder contains a small Behave and Selenium project for Zen Portal login an
 In PowerShell, set your own account values before running the scenarios:
 
 ```powershell
-$env:ZEN_PORTAL_URL = "https://www.zenclass.in/login"
+$env:ZEN_PORTAL_URL = "https://v2.zenclass.in/login"
 $env:ZEN_USERNAME = "your-email@example.com"
 $env:ZEN_PASSWORD = "your-password"
 ```

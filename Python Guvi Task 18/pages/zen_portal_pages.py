@@ -8,7 +8,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 
 class ZenLoginPage:
     # The page object keeps login locators and actions in one place.
-    URL = os.getenv("ZEN_PORTAL_URL", "https://www.zenclass.in/login")
+    URL = os.getenv("ZEN_PORTAL_URL", "https://v2.zenclass.in/login")
     EMAIL_INPUT = (By.XPATH, "//input[@placeholder='Enter your mail']")
     PASSWORD_INPUT = (By.XPATH, "//input[@type='password']")
     SIGN_IN_BUTTON = (By.XPATH, "//button[@type='submit' and normalize-space()='Sign in']")
